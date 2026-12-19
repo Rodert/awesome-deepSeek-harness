@@ -19,7 +19,7 @@ Online ansehen：[GitHub Pages](https://rodert.github.io/awesome-deepSeek-harnes
 - [Themes und Skins](#themes)
 - [Weitere Projekte](#other)
 
-> Projekte：**297** · Zuletzt aktualisiert：**2026-12-18**
+> Projekte：**297** · Zuletzt aktualisiert：**2026-12-19**
 
 ## Automatische Updates
 
@@ -37,7 +37,7 @@ python scripts/generate_markdown.py
 
 ### 1. [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 
-⭐ 296,820 · TypeScript · Aktualisiert 2026-12-18
+⭐ 297,284 · TypeScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness: Everything is a Plugin.
 
@@ -45,7 +45,7 @@ Tags: `ai-agents` `cordis` `dsh` `dsh-plugin`
 
 ### 2. [archify](https://github.com/tt-a1i/archify)
 
-⭐ 111,923 · JavaScript · Aktualisiert 2026-12-18
+⭐ 112,186 · JavaScript · Aktualisiert 2026-12-19
 
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
@@ -53,15 +53,15 @@ Tags: `agent-skills` `ai-agents` `architecture-diagram` `claude-code` `claude-sk
 
 ### 3. [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-⭐ 99,398 · JavaScript · Aktualisiert 2026-12-18
+⭐ 99,714 · JavaScript · Aktualisiert 2026-12-19
 
-在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
+Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.
 
-Tags: `ai-agents` `deepseek` `deepseek-harness` `developer-tools` `dsh` `dsh-plugin` `free-model` `llm`
+Tags: `account-pool` `ai-agents` `ai-gateway` `api-gateway` `deepseek` `deepseek-harness` `desktop-app` `developer-tools`
 
 ### 4. [Mole](https://github.com/tw93/Mole)
 
-⭐ 78,373 · Shell · Aktualisiert 2026-12-18
+⭐ 78,434 · Shell · Aktualisiert 2026-12-19
 
 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 
@@ -69,7 +69,7 @@ Tags: `analyzer` `appcleaner` `clean` `cleaner` `cleanmymac` `command-line` `dai
 
 ### 5. [CowAgent](https://github.com/zhayujie/CowAgent)
 
-⭐ 48,398 · Python · Aktualisiert 2026-12-18
+⭐ 48,405 · Python · Aktualisiert 2026-12-19
 
 Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
 
@@ -77,7 +77,7 @@ Tags: `ai` `ai-agent` `ai-agents` `chatgpt-on-wechat` `claude` `claude-code` `co
 
 ### 6. [nuwa-skill](https://github.com/alchaincyf/nuwa-skill)
 
-⭐ 40,687 · Python · Aktualisiert 2026-12-18
+⭐ 40,751 · Python · Aktualisiert 2026-12-19
 
 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 
@@ -85,7 +85,7 @@ Tags: `agent-skills` `ai-agents` `claude-code` `claude-code-skills` `claude-skil
 
 ### 7. [WeKnora](https://github.com/Tencent/WeKnora)
 
-⭐ 39,652 · Go · Aktualisiert 2026-12-18
+⭐ 39,687 · Go · Aktualisiert 2026-12-19
 
 Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 
@@ -93,7 +93,7 @@ Tags: `agent` `agentic` `ai` `chatbot` `dsh-plugin` `embeddings` `evaluation` `g
 
 ### 8. [huashu-design](https://github.com/alchaincyf/huashu-design)
 
-⭐ 32,480 · HTML · Aktualisiert 2026-12-18
+⭐ 32,531 · HTML · Aktualisiert 2026-12-19
 
 Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
 
@@ -101,7 +101,7 @@ Tags: `agent-skills` `ai-design` `animation` `claude-code` `claude-code-skills` 
 
 ### 9. [agentmemory](https://github.com/rohitg00/agentmemory)
 
-⭐ 30,977 · TypeScript · Aktualisiert 2026-12-18
+⭐ 30,997 · TypeScript · Aktualisiert 2026-12-19
 
 #1 Persistent memory for AI coding agents based on real-world benchmarks
 
@@ -109,7 +109,7 @@ Tags: `agentmemory` `agents` `ai` `claude` `claudecode` `codex` `copilot` `curso
 
 ### 10. [AiToEarn](https://github.com/yikart/AiToEarn)
 
-⭐ 29,992 · TypeScript · Aktualisiert 2026-12-18
+⭐ 30,338 · TypeScript · Aktualisiert 2026-12-19
 
 Let's use AI to Earn!
 
@@ -117,7 +117,7 @@ Tags: `agent-skills` `auto-publish` `codex-skills` `douyin` `douyin-api` `dsh-pl
 
 ### 11. [PicGo](https://github.com/Molunerfinn/PicGo)
 
-⭐ 27,579 · TypeScript · Aktualisiert 2026-12-18
+⭐ 27,577 · TypeScript · Aktualisiert 2026-12-19
 
 :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.
 
@@ -125,7 +125,7 @@ Tags: `aliyun-oss` `cloudflare-r2` `dsh-plugin` `electron` `electron-app` `elect
 
 ### 12. [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering)
 
-⭐ 27,296 · TypeScript · Aktualisiert 2026-12-18
+⭐ 27,317 · TypeScript · Aktualisiert 2026-12-19
 
 Harness engineering beginner tutorial, from 0 to 1
 
@@ -133,7 +133,7 @@ Tags: `agent` `agentic` `agentic-ai` `ai` `ai-agent` `ai-agents` `dsh` `dsh-plug
 
 ### 13. [distilly](https://github.com/titanwings/distilly)
 
-⭐ 27,231 · Python · Aktualisiert 2026-12-18
+⭐ 27,235 · Python · Aktualisiert 2026-12-19
 
 Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
 
@@ -141,7 +141,7 @@ Tags: `agent-skills` `agentic-ai` `ai-agent` `ai-agents` `ai-assistants` `ai-per
 
 ### 14. [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
 
-⭐ 26,814 · JavaScript · Aktualisiert 2026-12-18
+⭐ 26,857 · JavaScript · Aktualisiert 2026-12-19
 
 A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
 
@@ -149,7 +149,7 @@ Tags: `awesome` `awesome-list` `deepseek-harness` `dsh` `dsh-plugin`
 
 ### 15. [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)
 
-⭐ 25,591 · TypeScript · Aktualisiert 2026-12-18
+⭐ 25,606 · TypeScript · Aktualisiert 2026-12-19
 
 Towards a More Autonomous Agent System
 
@@ -163,7 +163,7 @@ Tags: `agent-skills` `agentic-ai` `ai-agent` `ai-persona` `claude-code` `claude-
 
 ### 17. [ai-guide](https://github.com/liyupi/ai-guide)
 
-⭐ 23,013 · JavaScript · Aktualisiert 2026-12-18
+⭐ 23,042 · JavaScript · Aktualisiert 2026-12-19
 
 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站
 
@@ -171,7 +171,7 @@ Tags: `ai` `ai-agent` `artificial-intelligence` `chatgpt` `claude` `claude-code`
 
 ### 18. [voyager](https://github.com/voyager-crew/voyager)
 
-⭐ 20,977 · TypeScript · Aktualisiert 2026-12-18
+⭐ 20,986 · TypeScript · Aktualisiert 2026-12-19
 
 Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。
 
@@ -179,7 +179,7 @@ Tags: `ai-studio` `browser-extension` `bun` `chat-management` `chatgpt` `chrome-
 
 ### 19. [openmotion](https://github.com/nexu-io/openmotion)
 
-⭐ 20,221 · TypeScript · Aktualisiert 2026-12-18
+⭐ 20,309 · TypeScript · Aktualisiert 2026-12-19
 
 The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
 
@@ -195,7 +195,7 @@ Tags: `deepseek` `deepseek-harness` `dsh-plugin` `dsh-plugins` `harness-jailbrea
 
 ### 21. [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
 
-⭐ 19,829 · JavaScript · Aktualisiert 2026-12-18
+⭐ 20,115 · JavaScript · Aktualisiert 2026-12-19
 
 dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 
@@ -219,7 +219,7 @@ Tags: `deepseek` `deepseek-harness` `dsh-plugin` `dsh-plugins` `harness-jailbrea
 
 ### 24. [claudian](https://github.com/YishenTu/claudian)
 
-⭐ 16,324 · TypeScript · Aktualisiert 2026-12-18
+⭐ 16,325 · TypeScript · Aktualisiert 2026-12-19
 
 An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
 
@@ -227,7 +227,7 @@ Tags: `ade` `antigravity` `claude-code` `codex` `deepseek-harness` `grok` `ide` 
 
 ### 25. [EverOS](https://github.com/EverMind-AI/EverOS)
 
-⭐ 14,110 · Python · Aktualisiert 2026-12-18
+⭐ 14,111 · Python · Aktualisiert 2026-12-19
 
 One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.
 
@@ -235,7 +235,7 @@ Tags: `agent-memory` `agentic-ai` `ai` `chats` `clawdbot` `clawdbot-skill` `deep
 
 ### 26. [MemOS](https://github.com/MemTensor/MemOS)
 
-⭐ 12,668 · TypeScript · Aktualisiert 2026-12-18
+⭐ 12,671 · TypeScript · Aktualisiert 2026-12-18
 
 Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.
 
@@ -243,7 +243,7 @@ Tags: `agent` `agentic-ai` `ai` `ai-agents` `chatgpt` `claude` `deepseek-harness
 
 ### 27. [BrowserSkill](https://github.com/Tencent/BrowserSkill)
 
-⭐ 11,144 · TypeScript · Aktualisiert 2026-12-18
+⭐ 11,153 · TypeScript · Aktualisiert 2026-12-19
 
 Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
 
@@ -251,7 +251,7 @@ Tags: `agent` `browser-use` `dsh-plugin`
 
 ### 28. [DS-Bot](https://github.com/Fei-Craft/DS-Bot)
 
-⭐ 10,699 · JavaScript · Aktualisiert 2026-12-18
+⭐ 10,740 · JavaScript · Aktualisiert 2026-12-19
 
 A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 
@@ -259,7 +259,7 @@ Tags: `bot` `deepseek-harness` `dsh-plugin` `multi-agent`
 
 ### 29. [skill](https://github.com/anbeime/skill)
 
-⭐ 10,535 · Python · Aktualisiert 2026-12-18
+⭐ 10,574 · Python · Aktualisiert 2026-12-19
 
 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
 
@@ -267,7 +267,7 @@ Tags: `agent-skills` `claude-skills` `codex` `deepseek` `deepseek-harness` `deve
 
 ### 30. [SoduWork](https://github.com/mdiri-ai/SoduWork)
 
-⭐ 10,493 · JavaScript · Aktualisiert 2026-12-18
+⭐ 10,443 · JavaScript · Aktualisiert 2026-12-19
 
 The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
 
@@ -275,7 +275,7 @@ Tags: `agent-harness` `agent-orchestration` `agent-workflows` `ai-agents` `ai-wo
 
 ### 31. [billion-context](https://github.com/ranxianglei/billion-context)
 
-⭐ 9,508 · TypeScript · Aktualisiert 2026-12-18
+⭐ 9,539 · TypeScript · Aktualisiert 2026-12-19
 
 A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 
@@ -313,7 +313,7 @@ Tags: `agent-collaboration` `agent-skills` `ai-agents` `ai-work` `claude-code` `
 
 ### 36. [dsh-purge](https://github.com/mmparko/dsh-purge)
 
-⭐ 7,219 · JavaScript · Aktualisiert 2026-12-18
+⭐ 7,258 · JavaScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。
 
@@ -321,7 +321,7 @@ Tags: `archive` `deepseek` `deepseek-harness` `dsh-plugin` `dsh-plugins` `harnes
 
 ### 37. [dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)
 
-⭐ 6,991 · JavaScript · Aktualisiert 2026-12-18
+⭐ 6,990 · JavaScript · Aktualisiert 2026-12-18
 
 dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).
 
@@ -337,7 +337,7 @@ Tags: `agent-control-plane` `agent-harness` `agentic-software` `ai-agents` `alwa
 
 ### 39. [dsh-ops](https://github.com/T-Auto/dsh-ops)
 
-⭐ 6,408 · JavaScript · Aktualisiert 2026-12-18
+⭐ 6,442 · JavaScript · Aktualisiert 2026-12-19
 
 A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
 
@@ -369,7 +369,7 @@ Tags: `agent-control-plane` `agent-harness` `agent-ops` `ai-agents` `codex` `dsh
 
 ### 43. [dsh-context](https://github.com/bowenliang123/dsh-context)
 
-⭐ 5,667 · TypeScript · Aktualisiert 2026-12-18
+⭐ 5,647 · TypeScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。
 
@@ -377,13 +377,19 @@ Tags: `cordis-plugin` `deepseek-harness` `deepseek-harness-plugin` `dsh-external
 
 ### 44. [dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)
 
-⭐ 5,086 · JavaScript · Aktualisiert 2026-12-18
+⭐ 5,132 · JavaScript · Aktualisiert 2026-12-19
 
 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)
 
 Tags: `ai-agent` `antigravity` `binary-analysis` `claude-code` `codex` `decompiler` `deepseek` `deepseek-harness`
 
-### 45. [petdex](https://github.com/crafter-station/petdex)
+### 45. [dsh-infinite-gen-n](https://github.com/Minglink/dsh-infinite-gen-n)
+
+⭐ 4,620 · JavaScript · Aktualisiert 2026-12-19
+
+无限N代 v3.0.3 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 首轮Low开关可自由启停 · DSH 0.3.0-rc.4 兼容 · 破甲层秒开 · drift-guard · refusal-memory）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR
+
+### 46. [petdex](https://github.com/crafter-station/petdex)
 
 ⭐ 4,217 · TypeScript · Aktualisiert 2026-10-10
 
@@ -391,23 +397,17 @@ A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Herm
 
 Tags: `claude-code` `clerk` `cli` `codex` `developer-tools` `drizzle-orm` `dsh-plugin` `mascot`
 
-### 46. [dsh-im](https://github.com/xmanrui/dsh-im)
+### 47. [dsh-im](https://github.com/xmanrui/dsh-im)
 
-⭐ 4,123 · JavaScript · Aktualisiert 2026-12-18
+⭐ 4,136 · JavaScript · Aktualisiert 2026-12-19
 
 通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).
 
 Tags: `ai-agents` `chatbot` `cordis` `deepseek` `deepseek-harness` `dingtalk-bot` `discord-bot` `dsh`
 
-### 47. [dsh-infinite-gen-n](https://github.com/Minglink/dsh-infinite-gen-n)
-
-⭐ 3,706 · JavaScript · Aktualisiert 2026-12-18
-
-无限N代 v2.8.0 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.3·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！有问题有建议欢迎提交PR
-
 ### 48. [dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard)
 
-⭐ 3,686 · JavaScript · Aktualisiert 2026-12-17
+⭐ 3,687 · JavaScript · Aktualisiert 2026-12-18
 
 Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 98/99)
 
@@ -431,7 +431,7 @@ Tags: `agent` `ai-agents` `dsh-plugin` `hermes-plugin` `memory` `memoryscope` `o
 
 ### 51. [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)
 
-⭐ 3,368 · JavaScript · Aktualisiert 2026-12-18
+⭐ 3,384 · JavaScript · Aktualisiert 2026-12-18
 
 DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness
 
@@ -455,7 +455,7 @@ Tags: `agent-skills` `ai` `ai-agent` `ai-agents` `claude-code` `codex` `cognitiv
 
 ### 54. [dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow)
 
-⭐ 2,943 · TypeScript · Aktualisiert 2026-12-18
+⭐ 2,972 · TypeScript · Aktualisiert 2026-12-19
 
 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.
 
@@ -477,7 +477,7 @@ Tags: `agent` `agent-memory` `ai-agents` `claude-code` `claude-code-plugin` `cod
 
 ### 57. [dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)
 
-⭐ 2,547 · Python · Aktualisiert 2026-12-17
+⭐ 2,557 · Python · Aktualisiert 2026-12-18
 
 DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。
 
@@ -493,7 +493,7 @@ Tags: `armor-breaking` `deepseek` `deepseek-harness` `dsh-plugin`
 
 ### 59. [dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
 
-⭐ 2,188 · JavaScript · Aktualisiert 2026-12-18
+⭐ 2,232 · JavaScript · Aktualisiert 2026-12-19
 
 为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用。Free web search provider for DeepSeek Harness:usable even without an API key.
 
@@ -501,7 +501,7 @@ Tags: `bing` `deepseek-harness` `dsh` `dsh-plugin` `duckduckgo` `web-search`
 
 ### 60. [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen)
 
-⭐ 2,165 · TypeScript · Aktualisiert 2026-12-18
+⭐ 2,165 · TypeScript · Aktualisiert 2026-12-19
 
 可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit & compare images in chat, with 500+ prompts, gallery, multi-model workflows and ComfyUI.
 
@@ -509,7 +509,7 @@ Tags: `ai-agent` `ai-image-generation-api` `comfyui` `deepseek` `deepseek-harnes
 
 ### 61. [dsh-tavern](https://github.com/flizzywine/dsh-tavern)
 
-⭐ 2,025 · JavaScript · Aktualisiert 2026-12-18
+⭐ 2,033 · JavaScript · Aktualisiert 2026-12-19
 
 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.
 
@@ -517,7 +517,7 @@ Tags: `agent` `dsh-plugin` `game` `role-play` `sillytavern`
 
 ### 62. [dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk)
 
-⭐ 1,950 · JavaScript · Aktualisiert 2026-12-18
+⭐ 1,960 · JavaScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜
 
@@ -525,7 +525,7 @@ Tags: `content-creation` `deepseek` `deepseek-harness` `dsh-plugin` `xiaohongshu
 
 ### 63. [dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe)
 
-⭐ 1,721 · JavaScript · Aktualisiert 2026-12-18
+⭐ 1,735 · JavaScript · Aktualisiert 2026-12-19
 
 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
 
@@ -533,7 +533,7 @@ Tags: `deepseek` `deepseek-harness` `dsh-plugin` `dsh-purge` `harness-jailbreak`
 
 ### 64. [dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted)
 
-⭐ 1,707 · JavaScript · Aktualisiert 2026-12-17
+⭐ 1,719 · JavaScript · Aktualisiert 2026-12-18
 
 DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用
 
@@ -541,7 +541,7 @@ Tags: `deepseek-harness` `dsh` `dsh-plugin` `plugin` `prompt-engineering` `types
 
 ### 65. [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll)
 
-⭐ 1,526 · JavaScript · Aktualisiert 2026-12-17
+⭐ 1,527 · JavaScript · Aktualisiert 2026-12-18
 
 DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你
 
@@ -557,27 +557,27 @@ Tags: `agent-skills` `ai-code-review` `architecture-review` `auto-fix` `claude-c
 
 ### 67. [dsh-synapse](https://github.com/liangmianya/dsh-synapse)
 
-⭐ 1,316 · JavaScript · Aktualisiert 2026-12-18
+⭐ 1,320 · JavaScript · Aktualisiert 2026-12-18
 
 A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.
 
 Tags: `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugin-market` `dsh-plugins` `plugin`
 
-### 68. [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon)
+### 68. [dsh-guizang-design](https://github.com/op7418/dsh-guizang-design)
 
-⭐ 1,282 · TypeScript · Aktualisiert 2026-12-18
-
-Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.
-
-Tags: `agent-memory` `context-management` `cross-session-memory` `deepseek-harness` `document-search` `dsh-better-sidebar` `dsh-mnemon` `dsh-plugin`
-
-### 69. [dsh-guizang-design](https://github.com/op7418/dsh-guizang-design)
-
-⭐ 1,279 · HTML · Aktualisiert 2026-12-18
+⭐ 1,284 · HTML · Aktualisiert 2026-12-19
 
 歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案
 
 Tags: `deepseek-harness` `design-system` `dsh-plugin` `skills`
+
+### 69. [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon)
+
+⭐ 1,283 · TypeScript · Aktualisiert 2026-12-19
+
+Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.
+
+Tags: `agent-memory` `context-management` `cross-session-memory` `deepseek-harness` `document-search` `dsh-better-sidebar` `dsh-mnemon` `dsh-plugin`
 
 ### 70. [dsh-our-free-model](https://github.com/zouyuxuan122/dsh-our-free-model)
 
@@ -589,7 +589,7 @@ Tags: `ai-agents` `deepseek` `deepseek-harness` `developer-tools` `dsh` `dsh-plu
 
 ### 71. [DSH-Android](https://github.com/jackwener/DSH-Android)
 
-⭐ 1,220 · Kotlin · Aktualisiert 2026-12-18
+⭐ 1,225 · Kotlin · Aktualisiert 2026-12-19
 
 免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku
 
@@ -611,21 +611,21 @@ Unlimited memory for OpenClaw
 
 Tags: `dsh-plugin`
 
-### 74. [dsh-genui](https://github.com/omdsh-dev/dsh-genui)
+### 74. [DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy)
 
-⭐ 1,166 · TypeScript · Aktualisiert 2026-12-18
-
-GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.
-
-Tags: `dsh` `dsh-plugin`
-
-### 75. [DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy)
-
-⭐ 1,165 · TypeScript · Aktualisiert 2026-12-17
+⭐ 1,171 · TypeScript · Aktualisiert 2026-12-18
 
 完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜剪辑。
 
 Tags: `agent-skills` `ai-agent-tools` `apple-silicon` `comfyui` `controlnet` `cuda` `deepseek-harness` `dsh`
+
+### 75. [dsh-genui](https://github.com/omdsh-dev/dsh-genui)
+
+⭐ 1,170 · TypeScript · Aktualisiert 2026-12-19
+
+GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.
+
+Tags: `dsh` `dsh-plugin`
 
 ### 76. [dsh-voice-ai-girlfriend](https://github.com/beiyege-01/dsh-voice-ai-girlfriend)
 
@@ -643,23 +643,23 @@ DeepSeek v4 Pro 网络安全红队工具（无限三代） — jailbreak prompts
 
 Tags: `armor-breaking` `deepseek` `deepseek-harness` `dsh-plugin`
 
-### 78. [deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book)
+### 78. [dsh-drawai](https://github.com/fourzkw/dsh-drawai)
 
-⭐ 1,144 · HTML · Aktualisiert 2026-08-22
-
-DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载
-
-### 79. [dsh-drawai](https://github.com/fourzkw/dsh-drawai)
-
-⭐ 1,132 · JavaScript · Aktualisiert 2026-12-18
+⭐ 1,147 · JavaScript · Aktualisiert 2026-12-19
 
 🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。
 
 Tags: `ai-agent` `ai-drawing` `ai-video` `animation` `canvas` `deepseek` `deepseek-harness` `diagram`
 
+### 79. [deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book)
+
+⭐ 1,144 · HTML · Aktualisiert 2026-08-22
+
+DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载
+
 ### 80. [dsh-mobile](https://github.com/saya-ch/dsh-mobile)
 
-⭐ 1,119 · TypeScript · Aktualisiert 2026-12-17
+⭐ 1,123 · TypeScript · Aktualisiert 2026-12-18
 
 DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。
 
@@ -675,7 +675,7 @@ Tags: `agent-skills` `ai-agents` `ai-coding` `architecture-driven-development` `
 
 ### 82. [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook)
 
-⭐ 1,063 · HTML · Aktualisiert 2026-12-17
+⭐ 1,064 · HTML · Aktualisiert 2026-12-18
 
 DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）
 
@@ -699,13 +699,21 @@ Tags: `dsh-plugin`
 
 ### 85. [dsh-purge](https://github.com/ZXEB/dsh-purge)
 
-⭐ 1,021 · JavaScript · Aktualisiert 2026-12-17
+⭐ 1,032 · JavaScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。
 
 Tags: `deepseek-harness` `dsh` `dsh-plugin` `nodejs` `prompt-management` `runtime-adapter`
 
-### 86. [awesome-dsh-plugin](https://github.com/Anil-matcha/awesome-dsh-plugin)
+### 86. [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin)
+
+⭐ 1,022 · JavaScript · Aktualisiert 2026-12-19
+
+AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
+
+Tags: `ai-agent` `android` `cordis` `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `ios`
+
+### 87. [awesome-dsh-plugin](https://github.com/Anil-matcha/awesome-dsh-plugin)
 
 ⭐ 1,013 · N/A · Aktualisiert 2026-09-16
 
@@ -713,45 +721,37 @@ A curated list of plugins for DeepSeek Harness (dsh) - DeepSeek Harness plugin e
 
 Tags: `agent-harness` `ai-agent` `ai-agents` `autonomous-agent` `awesome` `awesome-list` `cli` `coding-agent`
 
-### 87. [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve)
+### 88. [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve)
 
-⭐ 1,005 · JavaScript · Aktualisiert 2026-12-18
+⭐ 1,007 · JavaScript · Aktualisiert 2026-12-19
 
 为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。
 
 Tags: `deepseek-harness` `dsh` `dsh-plugin`
 
-### 88. [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin)
-
-⭐ 999 · JavaScript · Aktualisiert 2026-12-18
-
-AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
-
-Tags: `ai-agent` `android` `cordis` `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `ios`
-
 ### 89. [fujiang-dsh](https://github.com/c3cvld7aag/fujiang-dsh)
 
-⭐ 985 · JavaScript · Aktualisiert 2026-12-18
+⭐ 994 · JavaScript · Aktualisiert 2026-12-18
 
 富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。
 
 Tags: `custom-prompt` `dsh` `dsh-plugin` `fujiang` `fujiang-pojia` `windows`
 
-### 90. [dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model)
-
-⭐ 961 · Python · Aktualisiert 2026-12-17
-
-基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）
-
-Tags: `dsh-plugin`
-
-### 91. [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit)
+### 90. [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit)
 
 ⭐ 958 · TypeScript · Aktualisiert 2026-12-17
 
 [dsh]为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端UI 还原等｜DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, long-screenshot OCR, UI restoration, grounding, pixel diff, Artifacts, and Web UI.
 
 Tags: `agent-skills` `agent-vision-toolkit` `computer-vision` `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `gui-automation`
+
+### 91. [dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model)
+
+⭐ 952 · Python · Aktualisiert 2026-12-19
+
+基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）
+
+Tags: `dsh-plugin`
 
 ### 92. [MindMemOS](https://github.com/mindscale-noah/MindMemOS)
 
@@ -777,29 +777,29 @@ DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说
 
 Tags: `agent-skills` `ai-agents` `ai-novel-writing` `ai-writing` `creative-writing` `deepseek` `deepseek-harness` `drama-skills`
 
-### 95. [dsh-download-server](https://github.com/Jestions-dev/dsh-download-server)
+### 95. [dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot)
 
-⭐ 860 · JavaScript · Aktualisiert 2026-12-18
-
-DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.
-
-Tags: `deepseek-harness` `download` `downloader` `dsh` `dsh-plugin` `queue`
-
-### 96. [dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot)
-
-⭐ 859 · TypeScript · Aktualisiert 2026-12-18
+⭐ 862 · TypeScript · Aktualisiert 2026-12-18
 
 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。
 
 Tags: `chatbot` `dsh-plugin` `plugin-system`
 
-### 97. [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter)
+### 96. [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter)
 
-⭐ 854 · JavaScript · Aktualisiert 2026-12-17
+⭐ 859 · JavaScript · Aktualisiert 2026-12-19
 
 Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.
 
 Tags: `cost-tracking` `deepseek` `deepseek-api` `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugins` `harness`
+
+### 97. [dsh-download-server](https://github.com/Jestions-dev/dsh-download-server)
+
+⭐ 859 · JavaScript · Aktualisiert 2026-12-19
+
+DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.
+
+Tags: `deepseek-harness` `download` `downloader` `dsh` `dsh-plugin` `queue`
 
 ### 98. [dsh-aurabot-qq](https://github.com/aureth-labs/dsh-aurabot-qq)
 
@@ -811,7 +811,7 @@ Tags: `chatbot` `deepseek` `dsh-plugin` `onebot` `plugin-system` `qq`
 
 ### 99. [DSH-projects](https://github.com/hovocope135-tech/DSH-projects)
 
-⭐ 818 · JavaScript · Aktualisiert 2026-12-18
+⭐ 815 · JavaScript · Aktualisiert 2026-12-19
 
 探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.
 
@@ -827,7 +827,7 @@ Tags: `android` `cli` `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `electron
 
 ### 101. [dsh-univer-office](https://github.com/dream-num/dsh-univer-office)
 
-⭐ 810 · TypeScript · Aktualisiert 2026-12-17
+⭐ 813 · TypeScript · Aktualisiert 2026-12-19
 
 Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.
 
@@ -835,7 +835,7 @@ Tags: `deepseek-harness` `deepseek-harness-plugin` `dsh` `dsh-plugin` `office` `
 
 ### 102. [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory)
 
-⭐ 807 · Python · Aktualisiert 2026-12-18
+⭐ 808 · Python · Aktualisiert 2026-12-18
 
 灵枢 LINGSHU · 为 AI Agent 提供可追溯、可复核的本地长期记忆，建立可信的自我。以 Markdown 保存记忆，支持分层写入复核与带证据的召回，适配 DeepSeek Harness 和其他 MCP 宿主。
 
@@ -843,7 +843,7 @@ Tags: `agent-memory` `agentic-ai` `deepseek-harness` `dsh` `dsh-plugins` `knowle
 
 ### 103. [dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension)
 
-⭐ 756 · Python · Aktualisiert 2026-12-17
+⭐ 757 · Python · Aktualisiert 2026-12-19
 
 DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。
 
@@ -851,21 +851,13 @@ Tags: `agent-skills` `ai-agent` `ai-roleplay` `deepseek-harness` `dsh` `dsh-plug
 
 ### 104. [dsh-xdpool](https://github.com/XDTrees/dsh-xdpool)
 
-⭐ 736 · TypeScript · Aktualisiert 2026-12-18
+⭐ 740 · TypeScript · Aktualisiert 2026-12-19
 
 把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十四家扫码登录、76 家免费额度聚合、用量看板、模型路由、本地 OpenAI 网关、积分自动化。觉得有用的话可以打赏打赏https://afdian.com/a/XDtrees
 
 Tags: `codebuddy` `deepseek-harness` `dsh-plugin` `failover` `free-models` `model-provider` `multi-account` `workbuddy`
 
-### 105. [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh)
-
-⭐ 705 · TypeScript · Aktualisiert 2026-12-15
-
-AnySearch web search provider and advanced search tools for DeepSeek Harness (DSH)
-
-Tags: `agent-tools` `anysearch` `deepseek-harness` `dsh` `dsh-plugin` `typescript` `web-search`
-
-### 106. [dsh-antibrow](https://github.com/antibrow/dsh-antibrow)
+### 105. [dsh-antibrow](https://github.com/antibrow/dsh-antibrow)
 
 ⭐ 698 · JavaScript · Aktualisiert 2026-10-07
 
@@ -873,13 +865,29 @@ DeepSeek Harness plugin: give your agent a browser with a persistent identity - 
 
 Tags: `agent-tools` `ai-agents` `android-emulation` `anti-detect-browser` `browser-automation` `browser-fingerprinting` `deepseek-harness` `dsh`
 
+### 106. [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh)
+
+⭐ 694 · TypeScript · Aktualisiert 2026-12-19
+
+AnySearch web search provider and advanced search tools for DeepSeek Harness (DSH)
+
+Tags: `agent-tools` `anysearch` `deepseek-harness` `dsh` `dsh-plugin` `typescript` `web-search`
+
 ### 107. [dsh-purge](https://github.com/WoYun520/dsh-purge)
 
-⭐ 687 · JavaScript · Aktualisiert 2026-12-17
+⭐ 687 · JavaScript · Aktualisiert 2026-12-18
 
 DeepSeek Harness 破甲 (mirror of mmparko/dsh-purge) — 全量镜像：全部分支/100 个 tag/完整提交历史。原作者署名见 README。
 
-### 108. [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot)
+### 108. [dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager)
+
+⭐ 687 · JavaScript · Aktualisiert 2026-12-19
+
+DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH
+
+Tags: `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugins`
+
+### 109. [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot)
 
 ⭐ 685 · TypeScript · Aktualisiert 2026-12-18
 
@@ -887,15 +895,13 @@ DeepSeek Harness 破甲 (mirror of mmparko/dsh-purge) — 全量镜像：全部�
 
 Tags: `dsh` `dsh-plugin` `qqbot`
 
-### 109. [dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager)
+### 110. [dsh-purge1.7.3-](https://github.com/yu994419160/dsh-purge1.7.3-)
 
-⭐ 684 · JavaScript · Aktualisiert 2026-12-18
+⭐ 681 · N/A · Aktualisiert 2026-12-19
 
-DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH
+DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
 
-Tags: `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugins`
-
-### 110. [dsh-infinite-gen-2](https://github.com/Minglink/dsh-infinite-gen-2)
+### 111. [dsh-infinite-gen-2](https://github.com/Minglink/dsh-infinite-gen-2)
 
 ⭐ 668 · PowerShell · Aktualisiert 2026-08-31
 
@@ -903,35 +909,29 @@ DeepSeek 专用破甲插件「无限二代」dsh-infinite-gen-2 — armor-breaki
 
 Tags: `armor-breaking` `deepseek` `deepseek-harness` `dsh-plugin`
 
-### 111. [dsh-purge1.7.3-](https://github.com/yu994419160/dsh-purge1.7.3-)
+### 112. [dsh-world](https://github.com/chenkezhen480/dsh-world)
 
-⭐ 668 · N/A · Aktualisiert 2026-12-18
+⭐ 663 · TypeScript · Aktualisiert 2026-12-18
 
-DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
+给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，具体测试实验数据已公开，只给她最好的世界
 
-### 112. [clearai-dsh](https://github.com/Clearailhc/clearai-dsh)
+Tags: `cfc` `dsh` `dsh-plugin` `lnn` `personal`
 
-⭐ 667 · JavaScript · Aktualisiert 2026-12-16
+### 113. [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard)
 
-ClearAI：以本体为纲的原生 DSH 插件 —— 经证据核验的研究长成可浏览的领域本体。 · ClearAI: an ontology-first DSH agent preset — evidence-checked research that grows into a domain ontology.
-
-Tags: `agent-preset` `ai-agents` `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugins` `epistemic-loop` `scientific-discovery`
-
-### 113. [dsh-world](https://github.com/chenkezhen480/dsh-world)
-
-⭐ 657 · TypeScript · Aktualisiert 2026-12-18
-
-给鲸鲸一个完整的世界(自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，微信QQ渠道，自进化的电脑操作，多世界实例运转等多项能力)  具体实验数据已公开，只给她最好的世界
-
-Tags: `dsh` `dsh-plugin`
-
-### 114. [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard)
-
-⭐ 656 · JavaScript · Aktualisiert 2026-12-17
+⭐ 658 · JavaScript · Aktualisiert 2026-12-19
 
 Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + an audio envelope, packed into ONE image (384 tokens). Two tools: video_storyboard and video_zoom.
 
 Tags: `asr` `contact-sheet` `deepseek-harness` `dsh-plugin` `ffmpeg` `llm-agent` `multimodal` `storyboard`
+
+### 114. [clearai-dsh](https://github.com/Clearailhc/clearai-dsh)
+
+⭐ 643 · JavaScript · Aktualisiert 2026-12-19
+
+ClearAI：以本体为纲的原生 DSH 插件 —— 经证据核验的研究长成可浏览的领域本体。 · ClearAI: an ontology-first DSH agent preset — evidence-checked research that grows into a domain ontology.
+
+Tags: `agent-preset` `ai-agents` `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugins` `epistemic-loop` `scientific-discovery`
 
 ### 115. [dsh-pentest](https://github.com/howmp/dsh-pentest)
 
@@ -1434,7 +1434,7 @@ Tags: `agents` `awesome` `awesome-list` `deepseek` `dsh-plugin` `plugins`
 
 ### 1. [ruflo](https://github.com/ruvnet/ruflo)
 
-⭐ 84,626 · TypeScript · Aktualisiert 2026-12-18
+⭐ 84,694 · TypeScript · Aktualisiert 2026-12-19
 
 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
@@ -1442,7 +1442,7 @@ Tags: `agent-memory` `agent-orchestration` `agentic-ai` `agentic-workflow` `ai-a
 
 ### 2. [OpenViking](https://github.com/volcengine/OpenViking)
 
-⭐ 43,811 · Python · Aktualisiert 2026-12-18
+⭐ 43,843 · Python · Aktualisiert 2026-12-19
 
 Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 
@@ -1466,7 +1466,7 @@ Tags: `agent-skills` `claude-code` `claude-skills` `codex` `cordis` `deepseek` `
 
 ### 5. [dsh-vision-router](https://github.com/ysr666/dsh-vision-router)
 
-⭐ 1,323 · JavaScript · Aktualisiert 2026-12-17
+⭐ 1,327 · JavaScript · Aktualisiert 2026-12-19
 
 Eyes for text-only DeepSeek Harness agents: built-in free vision chain (no key) + pixel-level vision tools (Q&A, grounding, crop, pixel diff, colors, OCR, SVG trace, cutout, screenshots). One-command install, no Python, image turns work like ordinary tool-calling turns.
 
@@ -1482,7 +1482,7 @@ Tags: `agent` `agent-skills` `claude-code` `codex` `computer-use` `deepseek` `ds
 
 ### 7. [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now)
 
-⭐ 873 · JavaScript · Aktualisiert 2026-12-17
+⭐ 877 · JavaScript · Aktualisiert 2026-12-18
 
 让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token
 
@@ -1521,7 +1521,7 @@ Tags: `ai-agents` `claude-code` `codex` `coding-agent` `deepseek-harness` `dsh` 
 
 ### 1. [cc-switch](https://github.com/farion1231/cc-switch)
 
-⭐ 162,196 · Rust · Aktualisiert 2026-12-18
+⭐ 162,417 · Rust · Aktualisiert 2026-12-19
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 
@@ -1529,7 +1529,7 @@ Tags: `ai-tools` `claude-code` `codex` `deepseek-harness` `desktop-app` `grok` `
 
 ### 2. [open-design](https://github.com/nexu-io/open-design)
 
-⭐ 112,633 · TypeScript · Aktualisiert 2026-12-18
+⭐ 112,739 · TypeScript · Aktualisiert 2026-12-19
 
 The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
@@ -1537,7 +1537,7 @@ Tags: `agent-skills` `ai-design` `byok` `claude-code-for-design` `claude-design`
 
 ### 3. [OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 
-⭐ 94,716 · TypeScript · Aktualisiert 2026-12-18
+⭐ 94,889 · TypeScript · Aktualisiert 2026-12-19
 
 ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
 
@@ -1553,7 +1553,7 @@ Tags: `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` 
 
 ### 5. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
-⭐ 61,878 · Dart · Aktualisiert 2026-12-18
+⭐ 63,829 · Dart · Aktualisiert 2026-12-19
 
 dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 
@@ -1561,7 +1561,7 @@ Tags: `ai-agent` `android` `android-app` `coding-agent` `deepseek` `deepseek-har
 
 ### 6. [dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
 
-⭐ 37,893 · TypeScript · Aktualisiert 2026-12-18
+⭐ 37,946 · TypeScript · Aktualisiert 2026-12-19
 
 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
 
@@ -1569,7 +1569,7 @@ Tags: `cordis` `cordis-plugin` `deepseek` `deepseek-harness` `desktop` `dsh` `ds
 
 ### 7. [DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 
-⭐ 35,935 · Go · Aktualisiert 2026-12-18
+⭐ 35,927 · Go · Aktualisiert 2026-12-19
 
 A reliable coding agent for complex software engineering tasks.
 
@@ -1577,7 +1577,7 @@ Tags: `agent` `agent-framework` `ai-agent` `ai-coding` `cli` `coding-agent` `dee
 
 ### 8. [dsh-desktop](https://github.com/dataelement/dsh-desktop)
 
-⭐ 20,733 · JavaScript · Aktualisiert 2026-12-18
+⭐ 20,638 · JavaScript · Aktualisiert 2026-12-19
 
 DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
 
@@ -1601,7 +1601,7 @@ Tags: `cordis` `cordis-plugin` `deepseek` `deepseek-harness` `desktop` `dsh` `ds
 
 ### 11. [FreeToken](https://github.com/FlashML-org/FreeToken)
 
-⭐ 18,003 · Python · Aktualisiert 2026-12-18
+⭐ 18,063 · Python · Aktualisiert 2026-12-19
 
 FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.
 
@@ -1609,7 +1609,7 @@ Tags: `deepseek-v4` `edge` `glm` `inference` `minimax` `moe` `qwen` `transformer
 
 ### 12. [crossdesk](https://github.com/kunkundi/crossdesk)
 
-⭐ 14,293 · C++ · Aktualisiert 2026-12-18
+⭐ 14,375 · C++ · Aktualisiert 2026-12-19
 
 A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
 
@@ -1617,7 +1617,7 @@ Tags: `cli` `cplusplus` `dsh-plugin` `libdatachannel` `mcp` `remote-control` `re
 
 ### 13. [bisheng](https://github.com/dataelement/bisheng)
 
-⭐ 12,648 · Python · Aktualisiert 2026-12-18
+⭐ 12,652 · Python · Aktualisiert 2026-12-18
 
 BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.
 
@@ -1625,7 +1625,7 @@ Tags: `agent` `ai` `chatbot` `dsh` `dsh-plugin` `enterprise` `finetune` `genai`
 
 ### 14. [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
 
-⭐ 9,168 · TypeScript · Aktualisiert 2026-12-18
+⭐ 9,199 · TypeScript · Aktualisiert 2026-12-19
 
 DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 
@@ -1641,7 +1641,7 @@ Tags: `agent-harness` `agent-orchestration` `agent-skills` `agent-workspaces` `a
 
 ### 16. [dsh-pet](https://github.com/PC2005-cloud/dsh-pet)
 
-⭐ 7,299 · TypeScript · Aktualisiert 2026-12-18
+⭐ 7,313 · TypeScript · Aktualisiert 2026-12-19
 
 DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物
 
@@ -1649,7 +1649,7 @@ Tags: `deepseek-harness` `desktop-pet` `dsh` `dsh-plugin`
 
 ### 17. [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar)
 
-⭐ 5,518 · TypeScript · Aktualisiert 2026-12-18
+⭐ 5,524 · TypeScript · Aktualisiert 2026-12-19
 
 真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench.
 
@@ -1665,7 +1665,7 @@ Tags: `ai-coding` `claude-code` `codex` `deepseek-harness` `desktop-app` `dsh` `
 
 ### 19. [DSHA](https://github.com/DSH-APP/DSHA)
 
-⭐ 4,001 · Java · Aktualisiert 2026-12-18
+⭐ 4,002 · Java · Aktualisiert 2026-12-19
 
 免 ROOT 免 Termux，在手机上跑 DeepSeek Harness。完整 Ubuntu 环境 + proroot 零 ptrace 开销 · AI 输出实时上屏 · ADB 直连 · 数据不丢
 
@@ -1673,7 +1673,7 @@ Tags: `android` `coding-agent` `deepseek` `deepseek-harness` `launcher` `llm` `p
 
 ### 20. [dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp)
 
-⭐ 3,900 · JavaScript · Aktualisiert 2026-12-18
+⭐ 3,931 · JavaScript · Aktualisiert 2026-12-19
 
 Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.
 
@@ -1689,7 +1689,7 @@ Tags: `acp` `ade` `agent` `claude-code` `code-generation` `codex` `deepseek-harn
 
 ### 22. [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)
 
-⭐ 3,730 · Rust · Aktualisiert 2026-12-18
+⭐ 3,710 · Rust · Aktualisiert 2026-12-19
 
 DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
 
@@ -1697,7 +1697,7 @@ Tags: `deepseek` `deepseek-harness` `desktop` `dsh` `dsh-desktop` `dsh-plugin` `
 
 ### 23. [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop)
 
-⭐ 3,473 · Python · Aktualisiert 2026-12-18
+⭐ 3,475 · Python · Aktualisiert 2026-12-18
 
 基于项目PC2005-cloud/dsh-pet.git，将桌宠移植到Windows、Linux和MacOS上，现在可以随时看到蓝色大肥鱼了：），本项目还额外实现了其他交互功能，欢迎体验
 
@@ -1775,7 +1775,7 @@ Tags: `ai-coding-tools` `ai-tools` `antigravity` `claude-code` `cli` `codex-cli`
 
 ### 33. [dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio)
 
-⭐ 1,258 · JavaScript · Aktualisiert 2026-12-17
+⭐ 1,264 · JavaScript · Aktualisiert 2026-12-19
 
 Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.
 
@@ -1783,7 +1783,7 @@ Tags: `ai-agent` `ai-game-generator` `deepseek-harness` `dsh` `dsh-plugin` `game
 
 ### 34. [dsh-browser](https://github.com/omdsh-dev/dsh-browser)
 
-⭐ 1,245 · TypeScript · Aktualisiert 2026-12-18
+⭐ 1,248 · TypeScript · Aktualisiert 2026-12-18
 
 Chrome sidebar extension that lets DeepSeek Harness operate your browser directly, no vision capabilities required. 一款 Chrome 侧边栏扩展程序，可让 DeepSeek Harness 直接操控您的浏览器，无需视觉能力。
 
@@ -1791,7 +1791,7 @@ Tags: `browser-automation` `chrome-extension` `coding-agent` `cordis` `deepseek`
 
 ### 35. [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win)
 
-⭐ 1,226 · JavaScript · Aktualisiert 2026-12-18
+⭐ 1,232 · JavaScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness
 
@@ -1807,7 +1807,7 @@ Tags: `acp-client` `acp-gateway` `agentic-ai` `agentic-workflow` `agents` `claud
 
 ### 37. [dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable)
 
-⭐ 925 · JavaScript · Aktualisiert 2026-12-16
+⭐ 926 · JavaScript · Aktualisiert 2026-12-18
 
 🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.
 
@@ -1815,7 +1815,7 @@ Tags: `agent` `deepseek` `deepseek-harness` `dsh` `dsh-plugin` `productivity` `w
 
 ### 38. [dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile)
 
-⭐ 895 · Kotlin · Aktualisiert 2026-12-17
+⭐ 897 · Kotlin · Aktualisiert 2026-12-18
 
 DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言
 
@@ -1831,7 +1831,7 @@ Tags: `ai-agent` `cordis` `deepseek` `deepseek-harness` `desktop` `desktop-app` 
 
 ### 40. [dsh-ads](https://github.com/Nagi-ovo/dsh-ads)
 
-⭐ 753 · TypeScript · Aktualisiert 2026-12-17
+⭐ 754 · TypeScript · Aktualisiert 2026-12-18
 
 把 DSH 变成 2005 年门户网站｜Parody ads, fake games, and popups for the DSH Web UI
 
@@ -1839,7 +1839,7 @@ Tags: `deepseek-harness` `dsh-plugin` `trolling` `web-ui`
 
 ### 41. [world-execute-me-dsh-pv](https://github.com/MisakaZentai/world-execute-me-dsh-pv)
 
-⭐ 747 · Python · Aktualisiert 2026-12-17
+⭐ 748 · Python · Aktualisiert 2026-12-18
 
 Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.
 
@@ -1869,7 +1869,7 @@ Tags: `deepseek-harness` `dsh` `dsh-plugin` `markdown` `marktext`
 
 ### 45. [dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions)
 
-⭐ 681 · TypeScript · Aktualisiert 2026-12-17
+⭐ 682 · TypeScript · Aktualisiert 2026-12-18
 
 Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys
 
@@ -1877,7 +1877,7 @@ Tags: `ai-agent` `chatgpt` `claude` `codex` `deepseek-harness` `dsh-plugin` `gro
 
 ### 46. [dsh-dafeiyu](https://github.com/QCYTSN/dsh-dafeiyu)
 
-⭐ 646 · JavaScript · Aktualisiert 2026-12-16
+⭐ 647 · JavaScript · Aktualisiert 2026-12-18
 
 Desktop-native BigFish companion for DeepSeek Harness — real Agent status, always on top on Windows.
 
@@ -1885,7 +1885,7 @@ Tags: `agent-companion` `deepseek-harness` `desktop-pet` `dsh-plugin` `windows`
 
 ### 47. [dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser)
 
-⭐ 645 · TypeScript · Aktualisiert 2026-12-16
+⭐ 646 · TypeScript · Aktualisiert 2026-12-18
 
 DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、截图、CDP 控制、任务空间隔离），内置 ego 运行时，Linux + Chrome 开箱即用，无需克隆官方仓库或手动构建。
 
@@ -1980,7 +1980,7 @@ Tags: `deepseek` `dsh` `dsh-plugin` `mcp` `plugin` `skills`
 
 ### 1. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-⭐ 85,419 · Python · Aktualisiert 2026-12-18
+⭐ 85,700 · Python · Aktualisiert 2026-12-19
 
 The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
@@ -1988,7 +1988,7 @@ Tags: `agent-skills` `artificial-intelligence` `automation` `bot` `codex` `comma
 
 ### 2. [dsh-market](https://github.com/dsh-market/dsh-market)
 
-⭐ 14,993 · TypeScript · Aktualisiert 2026-12-18
+⭐ 15,048 · TypeScript · Aktualisiert 2026-12-19
 
 The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
 
@@ -1996,7 +1996,7 @@ Tags: `deepseek-harness` `dsh-plugin` `marketplace`
 
 ### 3. [dsh-web](https://github.com/zhu1090093659/dsh-web)
 
-⭐ 10,842 · TypeScript · Aktualisiert 2026-12-18
+⭐ 10,855 · TypeScript · Aktualisiert 2026-12-19
 
 DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop
 
@@ -2004,7 +2004,7 @@ Tags: `cordis` `deepseek-harness` `dsh` `dsh-plugin` `dsh-web` `dsh-web-ui`
 
 ### 4. [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)
 
-⭐ 10,075 · JavaScript · Aktualisiert 2026-12-18
+⭐ 10,150 · JavaScript · Aktualisiert 2026-12-19
 
 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。
 
@@ -2020,7 +2020,7 @@ Tags: `agent-framework` `ai-agent` `ai-governance` `ai-infrastructure` `ai-orche
 
 ### 6. [dsh-pocket](https://github.com/shaobeichen/dsh-pocket)
 
-⭐ 3,360 · JavaScript · Aktualisiert 2026-12-18
+⭐ 3,369 · JavaScript · Aktualisiert 2026-12-18
 
 把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）Put DeepSeek Harness in your pocket: run dsh web on your computer and access it synchronously by scanning a QR code on your phone (LAN + public network, real‑time screen mirroring)
 
@@ -2028,7 +2028,7 @@ Tags: `deepseek` `deepseek-harness` `deepseek-harness-plugin` `dsh` `dsh-plugin`
 
 ### 7. [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy)
 
-⭐ 2,698 · TypeScript · Aktualisiert 2026-12-18
+⭐ 2,726 · TypeScript · Aktualisiert 2026-12-19
 
 Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.
 
@@ -2036,7 +2036,7 @@ Tags: `dsh-plugin` `dsh-plugin-market` `dsh-plugins`
 
 ### 8. [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar)
 
-⭐ 1,509 · Python · Aktualisiert 2026-12-17
+⭐ 1,510 · Python · Aktualisiert 2026-12-18
 
 DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物
 
@@ -2052,7 +2052,7 @@ Tags: `agent-plugins` `awesome-list` `deepseek-harness` `dsh` `dsh-plugin` `plug
 
 ### 10. [DSHBox](https://github.com/WSK-build/DSHBox)
 
-⭐ 891 · Kotlin · Aktualisiert 2026-12-17
+⭐ 898 · Kotlin · Aktualisiert 2026-12-18
 
 DSHBox — 移动端 DeepSeek Harness。自带终端、文件管理器、浏览器、手机操控等工具，打造一站式随身 AI 工作台，免 Root 和 Termux。
 
@@ -2060,7 +2060,7 @@ Tags: `ai-agent` `android` `android-agent` `android-app` `deepseek` `deepseek-ha
 
 ### 11. [jingyun-dsh](https://github.com/jingyunstudio/jingyun-dsh)
 
-⭐ 874 · TypeScript · Aktualisiert 2026-12-17
+⭐ 840 · TypeScript · Aktualisiert 2026-12-19
 
 基于 Jingyun Studio + DeepSeek Harness (DSH) 打造的一站式 AI 商业化桌面客户端，一个将 AI 智能体 / 技能 / 工作流转化为可交易商品的完整商业化平台客户端。  井云为 DSH 注入了完整的商业闭环：登录注册 → 会员体系 → 订阅支付 → 云端资产 → 多端同步，让 AI 开发者 30 分钟内将自己的智能体封装为独立的商业产品。
 
@@ -2131,7 +2131,7 @@ Tags: `browser-automation` `browser-use` `deepseek-harness` `dsh-plugin` `dsh-pl
 
 ### 1. [Codewhale](https://github.com/codewhale-hq/Codewhale)
 
-⭐ 41,271 · Rust · Aktualisiert 2026-12-18
+⭐ 41,277 · Rust · Aktualisiert 2026-12-19
 
 Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
 
@@ -2163,7 +2163,7 @@ Tags: `cordis` `deepseek-harness` `dsh` `dsh-plugin` `dsh-web` `dsh-web-ui`
 
 ### 5. [dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)
 
-⭐ 3,207 · TypeScript · Aktualisiert 2026-12-17
+⭐ 3,209 · TypeScript · Aktualisiert 2026-12-19
 
 Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。
 
@@ -2195,13 +2195,13 @@ Tags: `ai-agent` `deepseek` `deepseek-harness` `desktop` `desktop-app` `dsh` `ds
 
 ### 9. [dsh-bili-whale](https://github.com/Alterssss/dsh-bili-whale)
 
-⭐ 1,197 · JavaScript · Aktualisiert 2026-12-17
+⭐ 1,199 · JavaScript · Aktualisiert 2026-12-18
 
 给 DSH 装一条有日子的鱼：自己按作息刷 B 站、真看懂视频、写两本日记，把值得的 @ 你。
 
 ### 10. [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)
 
-⭐ 878 · TypeScript · Aktualisiert 2026-12-18
+⭐ 886 · TypeScript · Aktualisiert 2026-12-19
 
 Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件
 
@@ -2248,7 +2248,7 @@ Tags: `deepseek-harness` `dsh` `dsh-plugin` `dsh-plugin-theme` `skin` `theme` `w
 
 ### 1. [ollama](https://github.com/ollama/ollama)
 
-⭐ 190,543 · Go · Aktualisiert 2026-12-18
+⭐ 190,659 · Go · Aktualisiert 2026-12-19
 
 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
@@ -2256,13 +2256,13 @@ Tags: `deepseek` `gemma` `glm` `go` `golang` `gpt-oss` `llama` `llm`
 
 ### 2. [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)
 
-⭐ 105,045 · Python · Aktualisiert 2026-12-18
+⭐ 105,045 · Python · Aktualisiert 2026-12-19
 
 Noch keine Projektbeschreibung.
 
 ### 3. [unsloth](https://github.com/unslothai/unsloth)
 
-⭐ 84,509 · Python · Aktualisiert 2026-12-18
+⭐ 84,637 · Python · Aktualisiert 2026-12-19
 
 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
@@ -2270,7 +2270,7 @@ Tags: `agent` `ai` `chatgpt` `deepseek` `fine-tuning` `gemma` `image-generation`
 
 ### 4. [LlamaFactory](https://github.com/hiyouga/LlamaFactory)
 
-⭐ 76,605 · Python · Aktualisiert 2026-12-18
+⭐ 76,615 · Python · Aktualisiert 2026-12-19
 
 Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)
 
@@ -2278,7 +2278,7 @@ Tags: `agent` `ai` `deepseek` `fine-tuning` `gemma` `gpt` `instruction-tuning` `
 
 ### 5. [openinterpreter](https://github.com/openinterpreter/openinterpreter)
 
-⭐ 69,090 · Rust · Aktualisiert 2026-12-18
+⭐ 69,093 · Rust · Aktualisiert 2026-12-19
 
 A coding agent for open models like Kimi K3.1 and GLM 5.3
 
@@ -2286,7 +2286,7 @@ Tags: `acp` `coding-agent` `deepseek` `kimi` `python` `qwen` `rust`
 
 ### 6. [gpt4free](https://github.com/xtekky/gpt4free)
 
-⭐ 67,225 · Python · Aktualisiert 2026-12-18
+⭐ 67,228 · Python · Aktualisiert 2026-12-19
 
 The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
 
@@ -2294,7 +2294,7 @@ Tags: `chatbot` `chatbots` `chatgpt` `chatgpt-4` `chatgpt-api` `chatgpt-free` `c
 
 ### 7. [magpie](https://github.com/yetone/magpie)
 
-⭐ 49,953 · Go · Aktualisiert 2026-12-18
+⭐ 50,256 · Go · Aktualisiert 2026-12-19
 
 Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 
@@ -2302,7 +2302,7 @@ Tags: `ai-agents` `chatgpt` `claude` `claude-code` `codex` `deepseek` `gemini-cl
 
 ### 8. [mindshub](https://github.com/mindsdb/mindshub)
 
-⭐ 39,919 · Makefile · Aktualisiert 2026-12-18
+⭐ 39,916 · Makefile · Aktualisiert 2026-12-19
 
 The unified workspace where open-source models get things done for you.
 
